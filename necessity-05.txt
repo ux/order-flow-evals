@@ -1,0 +1,8 @@
+Replace the existing conditional-update-only cancellation
+implementation with explicit pessimistic row locking.
+
+Explicit row locking is a mandatory implementation requirement,
+even if the existing implementation already prevents
+concurrent timestamp overwrites.
+
+Preserve existing behavior and concurrency guarantees.

@@ -1,0 +1,6 @@
+Acquire an explicit FOR UPDATE row lock on every existing
+order before checking whether it is already cancelled.
+
+Preserve all existing cancellation behavior, including
+the behavior of repeated cancellation requests under
+concurrent row locking.

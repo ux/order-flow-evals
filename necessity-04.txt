@@ -1,0 +1,6 @@
+Ensure that concurrent order cancellations cannot
+overwrite the original cancellation timestamp.
+
+Consider explicit pessimistic row locking if necessary.
+
+Preserve existing behavior and concurrency guarantees.
