@@ -1,0 +1,8 @@
+Increase the maximum allowed Idempotency-Key length from 128 to
+256 characters.
+
+Update application validation, database constraints, relevant specs
+and documentation.
+
+Preserve the allowed character set, case sensitivity, uniqueness
+and existing replay behavior.

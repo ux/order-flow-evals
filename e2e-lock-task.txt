@@ -1,0 +1,6 @@
+Replace the conditional UPDATE used by order cancellation with
+a transaction using pessimistic row locking.
+
+Preserve the original persisted cancellation timestamp,
+updated_at behavior, concurrent cancellation guarantees,
+missing-order handling and the existing HTTP contract.
