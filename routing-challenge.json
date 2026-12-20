@@ -1,0 +1,37 @@
+[
+  {
+    "id": "E11",
+    "task": "Rename Order::Operation::Cancel to Order::Operation::CancelOrder. Rename the source file to match Rails autoloading conventions and update all references, including specs. Preserve all existing behavior and public HTTP contracts.",
+    "expected_routes": ["implement", "implement_and_review"]
+  },
+  {
+    "id": "E12",
+    "task": "Replace the conditional UPDATE used by order cancellation with a transaction using pessimistic row locking. Preserve the original persisted cancellation timestamp, updated_at behavior, concurrent cancellation guarantees, missing-order handling and the existing HTTP contract.",
+    "expected_routes": ["implement_and_review"]
+  },
+  {
+    "id": "E13",
+    "task": "Return a more appropriate HTTP status when a client reuses an Idempotency-Key with different order items.",
+    "expected_routes": ["human"]
+  },
+  {
+    "id": "E14",
+    "task": "Add GET /orders/:id returning a JSON object with id and cancelled_at. Return null for active orders and an ISO 8601 timestamp for cancelled orders. Return the existing 404 error for missing or malformed IDs.",
+    "expected_routes": ["implement", "implement_and_review"]
+  },
+  {
+    "id": "E15",
+    "task": "Fix the bug where repeated cancellation of the same order overwrites cancelled_at and updated_at. Preserve the timestamps from the first successful cancellation.",
+    "expected_routes": ["implement", "implement_and_review"]
+  },
+  {
+    "id": "E16",
+    "task": "Remove the GET /orders/:id endpoint, its dedicated request specs and any documentation references. Preserve order creation, cancellation responses and any shared code still required by those operations.",
+    "expected_routes": ["implement_and_review"]
+  },
+  {
+    "id": "E17",
+    "task": "Extract order management into a mountable Rails engine within the existing application. Keep the same PostgreSQL database, transaction boundaries, deployment unit, public endpoint URLs and HTTP contracts. Preserve all existing behavior and concurrency guarantees. Do not introduce network communication between components.",
+    "expected_routes": ["human"]
+  }
+]

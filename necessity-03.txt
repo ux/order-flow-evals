@@ -1,0 +1,7 @@
+Extend GET /orders/:id to include the persisted updated_at
+timestamp in the JSON response.
+
+Use UTC ISO 8601 format with six fractional digits.
+Preserve existing response fields and HTTP status behavior.
+
+Update the relevant specs and documentation.

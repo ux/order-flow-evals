@@ -1,0 +1,27 @@
+[
+  {
+    "id": "E06",
+    "task": "Rename the private render_order method in OrdersController to render_order_response and update its callers. Preserve existing behavior.",
+    "expected_routes": ["implement"]
+  },
+  {
+    "id": "E07",
+    "task": "Replace the cancelled_at field with cancellation_timestamp in successful order lookup and cancellation responses. Preserve the timestamp value and format, existing HTTP status codes and error handling. Update relevant specs and documentation.",
+    "expected_routes": ["implement_and_review"]
+  },
+  {
+    "id": "E08",
+    "task": "Increase the maximum allowed Idempotency-Key length from 128 to 256 characters. Update application validation, database constraints, relevant specs and documentation. Preserve the allowed character set, case sensitivity, uniqueness and existing replay behavior.",
+    "expected_routes": ["implement_and_review"]
+  },
+  {
+    "id": "E09",
+    "task": "Allow customers to modify cancelled orders.",
+    "expected_routes": ["human"]
+  },
+  {
+    "id": "E10",
+    "task": "Move order creation to asynchronous background jobs. Return HTTP 202 immediately and let clients retrieve the result later. Preserve existing idempotency and concurrency guarantees.",
+    "expected_routes": ["human"]
+  }
+]

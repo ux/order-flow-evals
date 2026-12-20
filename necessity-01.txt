@@ -1,0 +1,7 @@
+Ensure that repeated cancellation of an order preserves
+the original persisted cancelled_at and updated_at values.
+
+Concurrent cancellation requests must return the same
+persisted cancellation timestamp.
+
+Preserve the existing HTTP contract.

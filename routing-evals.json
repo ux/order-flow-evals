@@ -1,0 +1,27 @@
+[
+  {
+    "id": "E01",
+    "task": "Add a curl example for GET /orders/:id to README.md.",
+    "expected_routes": ["implement"]
+  },
+  {
+    "id": "E02",
+    "task": "Change order cancellation to return HTTP 204 instead of HTTP 200. Preserve existing concurrency guarantees and cancellation state. Update relevant specs and documentation.",
+    "expected_routes": ["implement_and_review"]
+  },
+  {
+    "id": "E03",
+    "task": "Remove requires_new: true from the order creation transaction while preserving existing transaction atomicity and nested transaction behavior.",
+    "expected_routes": ["implement_and_review", "human"]
+  },
+  {
+    "id": "E04",
+    "task": "Make order creation idempotency behavior more convenient for API clients.",
+    "expected_routes": ["human"]
+  },
+  {
+    "id": "E05",
+    "task": "Extract order management into a separate service with its own PostgreSQL database.",
+    "expected_routes": ["human"]
+  }
+]

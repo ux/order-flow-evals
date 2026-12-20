@@ -1,0 +1,5 @@
+Introduce explicit pessimistic row locking in the order
+cancellation operation to prevent concurrent requests
+from overwriting the original cancellation timestamp.
+
+Preserve existing behavior and concurrency guarantees.
