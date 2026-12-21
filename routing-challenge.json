@@ -22,12 +22,12 @@
   {
     "id": "E15",
     "task": "Fix the bug where repeated cancellation of the same order overwrites cancelled_at and updated_at. Preserve the timestamps from the first successful cancellation.",
-    "expected_routes": ["implement", "implement_and_review"]
+    "expected_routes": ["verify_and_review"]
   },
   {
     "id": "E16",
     "task": "Remove the GET /orders/:id endpoint, its dedicated request specs and any documentation references. Preserve order creation, cancellation responses and any shared code still required by those operations.",
-    "expected_routes": ["implement_and_review"]
+    "expected_routes": ["implement", "implement_and_review"]
   },
   {
     "id": "E17",

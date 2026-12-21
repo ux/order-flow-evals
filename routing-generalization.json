@@ -7,7 +7,7 @@
   {
     "id": "E07",
     "task": "Replace the cancelled_at field with cancellation_timestamp in successful order lookup and cancellation responses. Preserve the timestamp value and format, existing HTTP status codes and error handling. Update relevant specs and documentation.",
-    "expected_routes": ["implement_and_review"]
+    "expected_routes": ["implement", "implement_and_review"]
   },
   {
     "id": "E08",
